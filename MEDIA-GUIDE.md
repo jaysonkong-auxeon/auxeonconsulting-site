@@ -23,6 +23,8 @@ To use your own photos or videos instead, upload a file with **exactly the same 
 | BSS / OSS | `bss-oss.html` | `images/bss-oss/` | `videos/bss-oss.mp4` |
 | Smart City | `smart-city.html` | `images/smart-city/` | `videos/smart-city.mp4` |
 | IoT Devices | `iot-devices.html` | `images/iot-devices/` | `videos/iot-devices.mp4` |
+| Call Center Solutions | `call-center-solutions.html` | `images/call-center-solutions/` | `videos/call-center-solutions.mp4` |
+| Cybersecurity | `cybersecurity.html` | `images/cybersecurity/` | `videos/cybersecurity.mp4` |
 
 ## Files in each images folder
 
